@@ -114,7 +114,7 @@ var b=$('#telegramBtn');b.href=C.tg;$('#adv').href=C.adv||C.tg;
 if(pv)document.addEventListener('click',function(e){if(e.target.closest('a'))e.preventDefault()});
 b.addEventListener('click',function(e){
  e.preventDefault();if(pv)return;
- try{fbq('track','Subscribe',{content_name:'Telegram Community',button_click:true},{eventID:'telegram_subscribe_'+Date.now()})}catch(x){}
+ try{fbq('track','Lead',{content_name:'Telegram Community',button_click:true},{eventID:'telegram_Lead_'+Date.now()})}catch(x){}
  setTimeout(function(){location.href=C.tg},700);
 });
 if(C.auto){
